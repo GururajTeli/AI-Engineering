@@ -60,8 +60,8 @@ chatbot/
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/GururajTeli/chatbot.git
-cd chatbot
+git clone https://github.com/GururajTeli/AI-Engineering.git
+cd AI-Engineering/chatbot
 ```
 
 ### 2. Create a virtual environment
@@ -87,11 +87,6 @@ Create a `.env` file in the project root:
 
 ```env
 GEMINI_API_KEY=your_gemini_api_key
-DB_HOST=localhost
-DB_PORT=5432
-DB_NAME=your_database
-DB_USER=your_user
-DB_PASSWORD=your_password
 ```
 
 > ⚠️ Never commit `.env` or hardcode passwords in your code. Make sure `.env` is in `.gitignore`.
