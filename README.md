@@ -11,7 +11,7 @@ Learn AI Engineering by building. Each project focuses on a real use case.
 | # | Project | What it does | Built with |
 |---|---|---|---|
 | 1 | [AI-powered SQL Assistant](chatbot/) | Turns plain-English questions into SQL for a PostgreSQL database | Gemini API, PostgreSQL, Streamlit, Python |
-| 2 | [AI Data Agent](data-agent/) | An agent that explores the database, runs SQL, explains results and answers general questions | OpenAI, LangChain, PostgreSQL, Streamlit, Python |
+| 2 | [AI Data Agent](AI_data_agent/) | An agent that explores the database, runs SQL, explains results and answers general questions | OpenAI, LangChain, PostgreSQL, Streamlit, Python |
 
 ## Topics I'm Covering
 
