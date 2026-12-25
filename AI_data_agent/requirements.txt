@@ -1,0 +1,7 @@
+python-dotenv
+langchain
+langchain-openai
+psycopg[binary]
+pandas
+sqlalchemy
+streamlit
